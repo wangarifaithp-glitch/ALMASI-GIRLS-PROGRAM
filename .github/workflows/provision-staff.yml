@@ -50,7 +50,7 @@ jobs:
           STAFF_PASSWORD: ${{ secrets.STAFF_PASSWORD }}
           STAFF_NAME: peria fay
           STAFF_EMAIL: wangarifaithp@gmail.com
-          STAFF_ROLE: admin
+          STAFF_ROLE: administrator
         run: |
           python - <<'PY'
           import os
