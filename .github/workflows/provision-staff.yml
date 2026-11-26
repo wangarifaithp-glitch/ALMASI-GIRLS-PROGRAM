@@ -48,9 +48,9 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           STAFF_PASSWORD: ${{ secrets.STAFF_PASSWORD }}
-          STAFF_NAME: ${{ inputs.name }}
-          STAFF_EMAIL: ${{ inputs.email }}
-          STAFF_ROLE: ${{ inputs.role }}
+          STAFF_NAME: peria fay
+          STAFF_EMAIL: wangarifaithp@gmail.com
+          STAFF_ROLE: admin
         run: |
           python - <<'PY'
           import os
