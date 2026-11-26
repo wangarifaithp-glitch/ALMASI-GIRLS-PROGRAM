@@ -49,7 +49,7 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           STAFF_PASSWORD: ${{ secrets.STAFF_PASSWORD }}
           STAFF_NAME: peria fay
-          STAFF_EMAIL: wangarifaithp@gmail.com
+          STAFF_EMAIL: p45826592@gmail.com
           STAFF_ROLE: administrator
         run: |
           python - <<'PY'
